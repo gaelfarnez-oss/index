@@ -1,0 +1,57 @@
+ *{
+    padding: 0;
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.droite,gauche{
+    border: 2px solid black;
+    padding-left: 40px ;
+    padding-top: 100px;
+}
+body{
+    margin: 15px;
+    display: flex;
+}
+.gauche{
+    width: 40%;
+    background-color: #eae8e8;
+    border-radius: 45px 0px;
+    padding: 30px 15px;
+    display: flex;
+    flex-direction: column;
+}
+.image{
+    display: flex;
+    justify-content: center;
+}
+.image img{
+    border: 7px solid #98b8d3;
+    border-radius: 50%;
+    height: 250px;
+}
+.profil h2, .contact h2, .loisir H2{
+    color: #98b8d3;
+    margin-bottom: 15px;
+}
+a{
+    color: red;
+}
+ul{
+    list-style: none;
+}
+h1{
+    font-size: 4em;
+}
+h1+spam{
+    font-size: 2em;
+}
+hr{
+    border: 1px solid #98b8d3;
+    margin-bottom: 15px;
+}
+.formation,.parcours,.competence{
+    margin-bottom: 25px;
+}
+.competence ul li{
+    display: flex;
+}

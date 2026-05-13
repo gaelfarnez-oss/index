@@ -1,0 +1,19 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    height: 300px;
+    border: solid 2px black;
+    margin: 15px;/*Marge interne sur le body*/
+    display: flex;/*Actvaction de la flexibilité du bloc body*/
+    flex-direction: row;/*Direction de l'alignement des éléments enfant du body*/
+    gap: 30px;/*Espace entre les éléments enfants du body*/
+    /*Espace entre les élément de body*/
+    justify-content: flex-start;
+}
+section{
+    border: solid 2px red; 
+    width: 50%;
+
+}

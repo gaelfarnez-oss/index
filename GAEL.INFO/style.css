@@ -1,0 +1,46 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+h1{
+    font-size: 4em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+    text-align: justify;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    color: orange;
+}
+a:hover{
+    background-color: blue;
+    color: wheat;
+}
+ul{
+    list-style: none;
+}
+#para1{
+    color: blue;
+    
+}
+.para2{
+    color: yellow;
+    padding: 40px 15px;
+}
+div ul li{
+    color: yellow;
+    background-color: black;
+    font-size: 18px;
+
+}
+p,spam {
+    background-color: green;
+}
+*[title]{
+    font-size: 25px;
+}
+a[tatle="lien de l'accueil"]{
+    background-color: ;
+}

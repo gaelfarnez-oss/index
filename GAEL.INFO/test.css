@@ -1,0 +1,30 @@
+section{
+    border: 2px black solid;
+    padding: 15px;
+    width: 50%;
+    margin: 0px auto;
+}
+div{
+    border: 2px blue solid;
+    width: 95%;
+}
+body{
+    border: 2px red solid;
+    min-height: 100vh;
+    padding: 15px;
+}
+p{
+    width: 95%;
+}
+nav{
+     border: 2px blue solid;
+}
+ul{
+    border: 2px red solid;
+    display: flex;
+    margin: 10px auto;
+    width: 50%;
+    list-style: none;
+    justify-content: center;
+    gap: 30px;
+}

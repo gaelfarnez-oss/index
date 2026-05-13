@@ -1,0 +1,72 @@
+*{
+    padding: 0px;/* supression des marges Interne de chaque element HTML*/
+    margin: 0px; /* supression des marges Externe de chaque element HTML*/
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* police d'ecriture pour tout le document*/
+}
+body{
+    padding: 15px;/* espace entre le bord de la page et le contenu : marge interne dans le boddy*/
+}
+.haut{
+    
+    display: flex;/* pour aligner les éléments horizontalement dans la section de class haut*/
+    align-items: center;/* pour centrer verticalement les éléments dans la section de class haut*/
+    padding: 15px;/* espace entre le bord de la section et son contenu : marge interne dans la section de class haut*/
+    justify-content: center;/* pour centrer horizontalement les éléments dans la section de class haut*/
+}
+.vn{
+    border: red 8px solid;/* bordure rouge de 8 pixels d'épaisseur pour les éléments de la classe vn*/
+    border-radius: 50%;/* pour rendre la bordure circulaire, donnant ainsi une forme de cercle aux éléments de la classe vn*/
+    padding: 38px 40px;/* espace entre le bord de la section et son contenu : marge interne dans les éléments de la classe vn, avec 38 pixels en haut et en bas, et 40 pixels à gauche et à droite*/
+}
+.vn span{
+    font-size: 6em;/* taille de la police pour les éléments span à l'intérieur des éléments de la classe vn, définie à 6 fois la taille de la police par défaut*/
+    font-weight: bold;/* pour rendre le texte en gras dans les éléments span à l'intérieur des éléments de la classe vn*/
+    color: red;/* couleur du texte rouge pour les éléments span à l'intérieur des éléments de la classe vn*/
+}
+.info{
+    background-color: red;/* couleur de fond rouge pour les éléments de la classe info*/
+    text-align: right;/* alignement du texte à droite pour les éléments de la classe info*/
+    padding: 30px;/* espace entre le bord de la section et son contenu : marge interne dans les éléments de la classe info*/
+    width: 70%;/* largeur de 70% pour les éléments de la classe info*/
+}
+.milieu{
+    display: flex;/* positionné les elements enfant sue la meme ligne */
+    padding: 15px;/* espace entre le bord de la section et son contenu : marge interne dans la section de class milieu*/
+    gap: 50px;/* espace de 50 pixels entre les éléments enfants dans la section de class milieu*/
+    width: 90%;/* largeur de 90% pour la section de class milieu*/
+    margin: 0px auto;/* pour centrer horizontalement la section de class milieu en utilisant des marges automatiques à gauche et à droite, avec une marge de 0 pixels en haut et en bas*/
+}
+.gauche{
+    width: 50%;/* largeur de 50% pour la section de class gauche, prenant ainsi la moitié de l'espace disponible dans la section de class milieu*/
+}
+hr{
+    border: 5px red solid;/* bordure rouge de 5 pixels d'épaisseur pour les éléments hr, créant ainsi une ligne horizontale rouge épaisse*/
+    margin-bottom: 15px;/* espace de 15 pixels en dessous des éléments hr, créant ainsi une marge inférieure pour séparer les éléments suivants de la ligne horizontale*/
+}
+.gauche div, .droite div{
+    margin-bottom: 15px;/* espace de 15 pixels en dessous des éléments div à l'intérieur des sections de class gauche et droite, créant ainsi une marge inférieure pour séparer les éléments suivants de ces divs*/
+}
+.bas{
+    display: flex;/* pour aligner les éléments horizontalement dans la section de class bas*/
+    justify-content: space-around;/* pour distribuer l'espace de manière égale autour des éléments dans la section de class bas, créant ainsi un espacement uniforme entre les éléments*/
+    width: 70%;/* largeur de 70% pour la section de class bas, prenant ainsi une partie de l'espace disponible dans la section de class milieu*/
+    margin: 15px auto;/* pour centrer horizontalement la section de class bas en utilisant des marges automatiques à gauche et à droite, avec une marge de 15 pixels en haut et en bas*/
+}
+.bas div{
+    display: flex;/* pour aligner les éléments horizontalement dans les divs à l'intérieur de la section de class bas*/
+    flex-direction: column;/* pour empiler les éléments verticalement dans les divs à l'intérieur de la section de class bas, en changeant la direction du flux des éléments de ligne à colonne*/
+    align-items: center;/* pour centrer horizontalement les éléments dans les divs à l'intérieur de la section de class bas, en alignant les éléments au centre de leur conteneur parent*/
+    gap: 20px;/* espace de 20 pixels entre les éléments dans les divs à l'intérieur de la section de class bas, créant ainsi une marge entre les éléments empilés verticalement*/
+}
+.texte{
+    font-weight: bold;/* pour rendre le texte en gras dans les éléments de la classe texte*/
+}
+span a{
+    background-color: red;/* couleur de fond rouge pour les éléments a à l'intérieur des éléments span, créant ainsi un arrière-plan rouge pour les liens contenus dans les éléments span*/
+    padding: 15px;/* espace entre le bord de l'élément a et son contenu : marge interne dans les éléments a à l'intérieur des éléments span*/
+    border-radius: 50%;/* coins arrondis pour les éléments a à l'intérieur des éléments span, créant ainsi un style circulaire*/
+}
+i{
+    font-size: 20px;/* taille de la police de 20 pixels pour les éléments i, augmentant ainsi la taille du texte pour les éléments i*/
+    color: black;/* couleur du texte noir pour les éléments i, définissant ainsi la couleur du texte pour les éléments i*/
+}
